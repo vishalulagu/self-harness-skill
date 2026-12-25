@@ -17,11 +17,15 @@ AI_Agent/
 
 ## Setup & Run
 
-1. Copy `.env.example` to `.env` and add your OpenAI API key:
+1. Sync dependencies:
+   ```powershell
+   uv sync
+   ```
+2. Copy `.env.example` to `.env` and add your OpenAI API key:
    ```powershell
    Copy-Item .env.example .env
    ```
-2. Run the agent:
+3. Run the agent:
    ```powershell
    uv run ai-agent
    ```
